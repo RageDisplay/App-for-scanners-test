@@ -1,6 +1,6 @@
 Веб-форум на Python с использованием Flask
 Данное приложение намеренно написано с уязвимостями под OWASP Top 10 и другими для тестирования и развития навыков
-
+https://drive.google.com/file/d/1QHUglOCzWUhqkLZFLn6OpEOJenEzqchZ/view?usp=sharing
 ## Зависимости
 
 - Flask
